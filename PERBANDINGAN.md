@@ -59,4 +59,19 @@ Pengukuran otomatis dijalankan dengan browser pada lebar 360 px. Kriteria lain d
 ## Kesimpulan sementara
 Kedua versi dapat menyelesaikan alur utama dan menyimpan data. Versi B unggul pada kejelasan status layanan, kepastian dana, pembedaan aksi utama, umpan balik saat memproses, dan kerapian kualitas (area sentuh, mode gelap, keamanan formulir). Harga yang dibayar: kode sekitar 2,4 kali lebih banyak dan lebih banyak berkas spesifikasi yang harus dirawat.
 
-Ringkasan hasil kuesioner pengguna:Pada pengujian terhadap 5 responden, versi B (PRD + UX Skill) menyelesaikan 20 dari 20 percobaan tugas (80% tanpa kesulitan), sedangkan versi A (PRD saja) menyelesaikan 17 dari 20 (60% tanpa kesulitan). Rata-rata kejelasan layar gagal 3,8 pada versi B dan 3,4 pada versi A, sedangkan kemudahan keseluruhan sama (4,0). Sebagian besar responden menilai kedua aplikasi sama saja. Selisihnya kecil, jumlah responden terbatas, dan empat dari lima responden mencoba versi A lebih dulu, sehingga hasil ini tidak dianggap pasti. Rincian lengkap ada di Laporan Pengujian UX (folder Pengujian UX)..
+## Hasil kuesioner pengguna (n = 5, 18 Desember 2026)
+Lima responden (mahasiswa, wiraswasta, dan pekerja berusia 22-23 tahun) mengerjakan empat tugas yang sama di kedua aplikasi, lalu membandingkan. Analisis lengkap ada di folder Pengujian UX.
+
+| Ukuran | A: PRD saja | B: PRD + UX Skill |
+|---|---|---|
+| Responden bingung atau gagal pada T1 (status layanan) | 1 dari 5 | 1 dari 5 |
+| Responden bingung atau gagal pada T2 (membayar dan memahami hasil) | 4 dari 5 | 1 dari 5 |
+| Responden bingung atau gagal pada T3 (melapor kendala) | 3 dari 5 | 0 dari 5 |
+| Responden bingung atau gagal pada T4 (cara bayar lain) | 0 dari 5 | 2 dari 5 |
+| Rata-rata skor kejelasan layar gagal (semua / tanpa R2) | 3,4 / 4,0 | 3,8 / 4,5 |
+| Rata-rata kemudahan keseluruhan (semua / tanpa R2) | 4,0 / 4,75 | 4,0 / 4,75 |
+| Responden yang menjawab uang aman | 5 dari 5 | 5 dari 5 |
+
+Pada perbandingan langsung, sebagian besar responden menjawab "sama saja" (paham saat gagal: 3 sama, 2 memilih B; tenang soal uang: 4 sama, 1 memilih B; lebih mudah: 3 sama, 1 memilih A, 1 memilih B).
+
+**Pembacaan:** versi B lebih sedikit membuat responden bingung pada T2 dan T3 serta mendapat skor kejelasan lebih tinggi, tetapi versi A lebih lancar pada T4. Perbedaannya kecil dan belum pasti karena hanya 5 responden, satu responden (R2) memberi skor yang tampak keliru, dan 4 dari 5 responden mencoba Aplikasi 1 lebih dulu sehingga ada kemungkinan efek terbiasa.
